@@ -2,7 +2,7 @@
 
 Appvion is Olegs Celinskis's independent software consultancy. This static site describes .NET modernisation, Azure migrations, production troubleshooting and AI integration.
 
-The site uses plain HTML and CSS. Project enquiries use the existing public email address or LinkedIn; there is no form backend, tracker, checkout or JavaScript dependency.
+The site uses plain HTML and CSS. The current CSS lives in the document head so new HTML cannot be rendered with a cached stylesheet from an older deployment. The legacy styles.css file is kept for previously cached HTML. Project enquiries use the existing public email address or LinkedIn; there is no form backend, tracker, checkout or JavaScript dependency.
 
 ## Preview
 

@@ -12,7 +12,103 @@
   <meta property="og:title" content="Appvion | Software engineering consultancy">
   <meta property="og:description" content="Modernise the software you already rely on. Work directly with principal software engineer Olegs Celinskis.">
   <link rel="icon" href="appvion.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <style>
+:root{color-scheme:light;--ink:#131f2e;--navy:#101c2c;--deep:#0b1522;--paper:#f7f8f6;--muted:#465768;--line:#dce4df;--lime:#d8f591;--green:#376555;--max:1180px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #639153;outline-offset:5px;border-radius:4px}
+.hero a:focus-visible,.site-header a:focus-visible,.contact a:focus-visible{outline-color:var(--lime)}
+img{display:block;max-width:100%}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}
+.wrap{width:min(calc(100% - 64px),var(--max));margin-inline:auto}
+.skip{position:absolute;z-index:5;top:8px;left:8px;background:var(--lime);color:var(--deep);padding:10px 15px;transform:translateY(-150%)}
+.skip:focus{transform:none}
+.site-header{background:var(--navy);color:#f3f9f4;border-bottom:1px solid #30404e}
+.header-inner,.footer-inner{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:1.35rem;font-weight:780;display:inline-flex;align-items:center;gap:8px;letter-spacing:-.055em;text-decoration:none;line-height:1;white-space:nowrap}
+.brand-dot{margin-left:-7px;color:#99b947}
+nav{display:flex;align-items:center;gap:clamp(12px,3vw,34px);font-size:.92rem;font-weight:630}
+nav a{text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+nav a:hover,.quiet:hover{text-decoration:underline}
+.nav-cta{padding:0 12px;border:1px solid #617563;border-radius:6px;color:var(--lime)}
+.hero{background:radial-gradient(ellipse at 86% 32%,#213c44 0%,transparent 55%),var(--navy);color:#f9fbf7;padding:clamp(58px,8vw,112px) 0}
+.hero-grid{display:grid;grid-template-columns:1.24fr .8fr;align-items:center;gap:clamp(32px,6vw,82px)}
+.eyebrow,.overline,.card-tag,.diagram-caption,.diagram-footer,.diagram small,.node b,.stack span:first-child,.steps li>span{font:650 .73rem/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.085em;text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:9px;color:var(--lime);margin-bottom:20px}
+.eyebrow span,.diagram-caption i{display:inline-block;width:8px;height:8px;background:var(--lime);border-radius:50%;flex:none}
+h1{font-size:clamp(2.55rem,5.7vw,5.35rem);font-weight:770;line-height:1.01}
+h1 em{display:block;font-style:normal;color:var(--lime)}
+.hero-copy{font-size:clamp(1rem,1.65vw,1.18rem);color:#d7e2e6;max-width:55ch;margin-top:24px}
+.actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:28px}
+.button{display:inline-flex;min-height:50px;align-items:center;justify-content:center;gap:16px;padding:12px 19px;border-radius:6px;font-weight:760;text-decoration:none}
+.primary{background:var(--lime);color:var(--deep)}
+.primary:hover{background:#e8ffb5}
+.quiet{font-size:.92rem;text-decoration:none;color:#edf4ee;padding-block:10px}
+.hero-note{color:#c3d4d7;font-size:.88rem;margin-top:25px}
+.diagram{min-width:0;background:#111f2b;border:1px solid #4b6267;border-radius:13px;overflow:hidden;box-shadow:0 18px 60px #070d164f}
+.diagram-caption,.diagram-footer{padding:14px 17px;color:#d0dede;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.65rem}
+.diagram-caption{border-bottom:1px solid #364d51}
+.diagram-caption i{height:6px;width:6px;margin-right:5px;vertical-align:1px}
+.diagram-body{padding:21px;background-image:radial-gradient(#3b525a 1px,transparent 1px);background-size:16px 16px}
+.node{display:flex;gap:12px;align-items:center;padding:11px 12px;border:1px solid #506367;background:#162734;border-radius:7px;min-height:64px}
+.node strong,.node small{display:block}.node strong{font-size:clamp(.85rem,1.5vw,1.04rem);line-height:1.3}
+.node small{font-size:.6rem;color:#c5d6d7;margin-bottom:3px}
+.node b{padding:5px 7px;color:var(--lime);background:#263b41;border-radius:4px}
+.node.middle{border-color:#a6c970}.node.end{background:#243736}
+.wire{margin-left:31px;height:17px;border-left:1px solid #a6c970}
+.diagram-footer{border-top:1px solid #364d51}
+.strip{background:#e9eee7;border-bottom:1px solid var(--line)}
+.stack{display:flex;align-items:center;justify-content:space-between;gap:8px 26px;flex-wrap:wrap;padding-block:16px;color:#293d40;font-size:.91rem;font-weight:710}
+.stack span:first-child,.overline,.card-tag,.steps li>span{color:var(--green)}
+.section{padding-block:clamp(54px,8vw,100px)}
+.section-head{max-width:65ch;margin-bottom:28px}
+.overline{margin-bottom:12px}
+h2{font-size:clamp(2rem,4.2vw,3.55rem)}
+.section-head>p:last-child:not(.overline){color:var(--muted);margin-top:12px}
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:9px;padding:clamp(20px,3vw,31px)}
+.card h3,.work h3,.steps h3{font-size:clamp(1.2rem,2.25vw,1.6rem);margin:10px 0}
+.card p,.about p:not(.overline):not(.founder-title),.steps p{color:var(--muted)}
+.process{background:#eaf0e9;border-block:1px solid var(--line)}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.steps li{border-top:1px solid #a5b9ab;padding:13px 0 0}
+.about{display:grid;grid-template-columns:1.15fr .85fr;align-items:start;gap:clamp(25px,6vw,76px)}
+.founder-title{font-weight:750;margin:12px 0;color:#315d4d}
+.text-link{display:inline-block;margin-top:16px;font-weight:690;color:#285344}
+.work{background:#edf1e9;border:1px solid var(--line);border-radius:9px;padding:24px}
+.contact{background:var(--navy);color:#f4faf4;padding-block:clamp(43px,6vw,72px)}
+.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:26px}
+.contact-inner p:not(.eyebrow){color:#d6e2e4;max-width:57ch;margin-top:13px}
+.contact-links{display:grid;gap:9px;text-align:center;flex:none}
+.contact-links>a:last-child{font-size:.9rem;padding-block:8px}
+.footer{background:#e9eee7;color:#364750}.footer-inner{font-size:.85rem;padding-block:12px}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr .73fr;gap:27px}.wrap{width:min(calc(100% - 48px),var(--max))}.diagram-body{padding:14px}.diagram-caption,.diagram-footer{padding-inline:11px}}
+@media(max-width:670px){.hero-grid,.about,.steps{grid-template-columns:1fr}.diagram{max-width:490px;width:100%}.wrap{width:calc(100% - 36px)}.contact-inner,.footer-inner{align-items:flex-start;flex-direction:column}.contact-links{text-align:left}.contact-links .button{justify-content:flex-start}.footer-inner{padding-block:21px}}
+@media(max-width:460px){.services{grid-template-columns:1fr}.brand{font-size:1.12rem;gap:5px}.brand-dot{margin-left:-4px}.brand img{width:26px;height:26px}nav{font-size:.81rem;gap:9px}.nav-cta{padding-inline:7px}.header-inner{gap:7px;min-height:62px}.stack{justify-content:flex-start}.stack span:first-child{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Mobile: keep the offer and the way to contact us above the decorative artwork. */
+@media(max-width:670px){
+ .hero{padding-block:40px 34px}
+ .hero .diagram{display:none}
+ .hero .eyebrow{margin-bottom:13px;font-size:.67rem}
+ h1{font-size:clamp(2.15rem,8vw,3.55rem);line-height:1.04;letter-spacing:-.043em}
+ .hero-copy{margin-top:16px;line-height:1.52}
+ .actions{margin-top:20px;gap:6px 16px}
+ .hero-note{margin-top:14px;line-height:1.4}
+ .quiet{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+ .section{padding-block:42px}
+ .section-head{margin-bottom:19px}
+ .stack{padding-block:13px;gap:6px 16px;font-size:.83rem}
+}
+@media(max-width:360px){
+ .header-inner{flex-wrap:wrap;justify-content:space-between}
+ nav{gap:7px}.nav-cta{padding-inline:6px}
+ .actions{align-items:flex-start;flex-direction:column}
+}
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
