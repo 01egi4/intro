@@ -1,13 +1,20 @@
 # Appvion
 
-Appvion is Olegs Celinskis's independent software consultancy. This static site describes .NET modernisation, Azure migrations, production troubleshooting and AI integration.
+Software development and integration services: [appvion.xyz](https://appvion.xyz/).
 
-The site uses plain HTML and CSS. The current CSS lives in the document head so new HTML cannot be rendered with a cached stylesheet from an older deployment. The legacy styles.css file is kept for previously cached HTML. Project enquiries use the existing public email address or LinkedIn; there is no form backend, tracker, checkout or JavaScript dependency.
+## Open-source projects
 
-## Preview
+- [NuGet Release Doctor](projects/nuget-release-doctor/README.md): read-only .NET 8 CLI for package inspection and release checks. [Download v0.1.0](https://appvion.xyz/projects/nuget-release-doctor/downloads/Appvion.NuGetReleaseDoctor.0.1.0.nupkg).
+- [Repair Ledger](projects/repair-ledger/README.md): local-first renovation tracker. [Open the app](https://appvion.xyz/projects/repair-ledger/).
+- [Label Notebook](projects/label-notebook/README.md): local-first product notebook and browser OCR. [Open the app](https://appvion.xyz/projects/label-notebook/).
+- [RunaAI Desktop](https://github.com/01egi4/RunaAI-desktop/releases/latest): offline Windows transcription, in its own repository.
 
-Run `python3 -m http.server 8000` from the repository root, then open `http://localhost:8000`. Check the navigation, project links and contact links on desktop and at a narrow viewport.
+Each project has its own instructions, licence and tests. The browser apps keep records in this browser; export a backup before clearing site data or changing devices. Neither app requires an account.
+
+## Run the website locally
+
+From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000/`. Appvion and both web apps are static, with no build step. Label Notebook downloads OCR libraries and models on demand; photos are processed in the browser. The .NET CLI has separate build and install instructions.
 
 ## Deployment
 
-The existing GitHub Pages custom domain is [appvion.xyz](https://appvion.xyz/). Keep the root `CNAME` file when updating the website. Do not copy contact or preview settings into it.
+Cloudflare Workers Static Assets is connected to `main`. Keep `CNAME` for the older GitHub Pages fallback until that fallback is retired. The root `.assetsignore` excludes repository-only files from the Worker’s public static asset bundle.

@@ -1,0 +1,16 @@
+# Repository-only files are public on GitHub, not part of the hosted apps.
+/.git/
+/.gitignore
+/README.md
+/CNAME
+/script.js
+/projects/**/README.md
+/projects/**/LICENSE
+/projects/**/package.json
+/projects/**/.gitignore
+/projects/**/test/
+/projects/**/tests/
+/projects/**/*.test.cjs
+/projects/**/*.test.js
+/projects/**/*.cs
+/projects/**/*.csproj

@@ -1,0 +1,7 @@
+bin/
+obj/
+artifacts/
+.tools/
+.sdk/
+__pycache__/
+
