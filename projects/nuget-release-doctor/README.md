@@ -4,7 +4,7 @@ A read-only .NET CLI for the moment before you publish a NuGet package. Inspect 
 
 ## Install the v0.1.0 package
 
-Download [Appvion.NuGetReleaseDoctor.0.1.0.nupkg](https://appvion.xyz/projects/nuget-release-doctor/downloads/Appvion.NuGetReleaseDoctor.0.1.0.nupkg) into an empty folder and run this from that folder with the .NET 8 SDK:
+Download [Appvion.NuGetReleaseDoctor.0.1.0.nupkg](https://01egi4.github.io/intro/projects/nuget-release-doctor/downloads/Appvion.NuGetReleaseDoctor.0.1.0.nupkg) into an empty folder and run this from that folder with the .NET 8 SDK:
 
 ```sh
 dotnet tool install Appvion.NuGetReleaseDoctor --add-source . --tool-path ./.tools --version 0.1.0

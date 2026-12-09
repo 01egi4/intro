@@ -108,7 +108,6 @@ h2{font-size:clamp(2rem,4.2vw,3.55rem)}
  nav{gap:7px}.nav-cta{padding-inline:6px}
  .actions{align-items:flex-start;flex-direction:column}
 }
- .project-card{display:flex;flex-direction:column;align-items:flex-start;background:#fff}.project-card .overline{margin-bottom:0}.project-card>p:not(.overline){color:var(--muted);max-width:62ch}.project-links{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:auto;padding-top:5px}.about{display:block;border-top:1px solid var(--line);padding-block:clamp(34px,6vw,72px)}.about>div{max-width:57ch}
   </style>
 </head>
 <body>
@@ -118,7 +117,7 @@ h2{font-size:clamp(2rem,4.2vw,3.55rem)}
       <a class="brand" href="#home" aria-label="Appvion home"><img src="appvion.svg" width="32" height="32" alt="">Appvion<span class="brand-dot">.</span></a>
       <nav aria-label="Main navigation">
         <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
         <a class="nav-cta" href="#contact">Contact <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -170,39 +169,21 @@ h2{font-size:clamp(2rem,4.2vw,3.55rem)}
         </ol>
       </div>
     </section>
-    <section class="wrap section project-section" id="projects" aria-labelledby="projects-title">
-      <div class="section-head"><p class="overline">03 / PROJECTS</p><h2 id="projects-title">Tools you can use</h2><p>Open-source and independent tools for software releases, renovation planning and working with everyday documents and labels.</p></div>
-      <div class="services">
-        <article class="work project-card">
-          <p class="overline">DEVELOPER TOOL · .NET CLI</p><h3>NuGet Release Doctor</h3>
-          <p>Inspect a package before publishing it: read the manifest, check version collisions in a feed and get a proposed next version without pushing anything.</p>
-          <div class="project-links"><a class="text-link" href="projects/nuget-release-doctor/downloads/Appvion.NuGetReleaseDoctor.0.1.0.nupkg" download>Download for .NET 8 <span aria-hidden="true">↓</span></a><a class="text-link" href="https://github.com/01egi4/intro/tree/main/projects/nuget-release-doctor">Source and install guide <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article class="work project-card">
-          <p class="overline">LOCAL-FIRST WEB APP</p><h3>Repair Ledger</h3>
-          <p>Track renovation tasks, measurements and purchases by room. Keep photos and prerequisites alongside the work, then export a backup.</p>
-          <div class="project-links"><a class="text-link" href="projects/repair-ledger/">Open the app <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/01egi4/intro/tree/main/projects/repair-ledger">Source <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article class="work project-card">
-          <p class="overline">MOBILE WEB APP · IMAGE OCR</p><h3>Label Notebook</h3>
-          <p>Turn an ingredients photo into editable text and organise products by shop. Photos and notes stay in the browser unless you export them.</p>
-          <div class="project-links"><a class="text-link" href="projects/label-notebook/">Open the app <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/01egi4/intro/tree/main/projects/label-notebook">Source <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article class="work project-card">
-          <p class="overline">WINDOWS DESKTOP · LOCAL AI</p><h3>RunaAI Desktop</h3>
-          <p>Transcribe audio on a Windows computer without sending the recording to a hosted transcription service. Includes Latvian speech recognition.</p>
-          <div class="project-links"><a class="text-link" href="https://github.com/01egi4/RunaAI-desktop/releases/latest">Public release <span aria-hidden="true">↗</span></a></div>
-        </article>
-      </div>
-    </section>
     <section class="wrap section about" id="about" aria-labelledby="founder-title">
       <div>
-        <p class="overline">04 / ABOUT APPVION</p>
+        <p class="overline">03 / ABOUT APPVION</p>
         <h2 id="founder-title">Olegs Celinskis</h2>
         <p class="founder-title">Founder &amp; Principal Software Engineer</p>
         <p>Appvion is an independent software practice focused on building and improving business applications.</p>
         <a class="text-link" href="https://www.linkedin.com/in/olegscelinskis/">Founder profile on LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
+      <article class="work" id="projects">
+        <p class="overline">INDEPENDENT PROJECT</p>
+        <h3>RunaAI Desktop</h3>
+        <p>A Windows transcription application that runs speech recognition locally, including support for Latvian. An example of putting AI inside a desktop workflow without relying on a hosted transcription service.</p>
+        <a class="text-link" href="https://github.com/01egi4/RunaAI-desktop/releases/latest">View the public release <span aria-hidden="true">↗</span></a>
+        <p><a class="text-link" href="https://github.com/01egi4/intro/tree/main/projects">Other work samples on GitHub <span aria-hidden="true">↗</span></a></p>
+      </article>
     </section>
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-inner"><div><p class="eyebrow"><span aria-hidden="true"></span> Project enquiries</p><h2 id="contact-title">What would you like to build or fix?</h2><p>Tell us what you want to build or change, what you already have and whether there’s a deadline. An outline is enough to start.</p></div>
