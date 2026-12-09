@@ -1,196 +1,97 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Olegs Celinskis - Software Developer Portfolio">
-    <title>Olegs Celinskis | Developer</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Appvion | .NET Modernisation, Azure &amp; AI Integration</title>
+  <meta name="description" content="Founder-led software consultancy for .NET modernisation, Azure migrations, production fixes and AI integration. Work directly with principal engineer Olegs Celinskis.">
+  <meta name="theme-color" content="#101c2c">
+  <link rel="canonical" href="https://appvion.xyz/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://appvion.xyz/">
+  <meta property="og:title" content="Appvion | Software engineering consultancy">
+  <meta property="og:description" content="Modernise the software you already rely on. Work directly with principal software engineer Olegs Celinskis.">
+  <link rel="icon" href="appvion.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">OS</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Appvion home"><img src="appvion.svg" width="32" height="32" alt="">Appvion<span class="brand-dot">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true"></span> Independent software consultancy</p>
+          <h1 id="headline">Modernise the software you <em>already rely on.</em></h1>
+          <p class="hero-copy">I help businesses upgrade legacy .NET applications, move workloads to Azure, fix persistent bugs and build AI into existing workflows. You work directly with me, from the first review through to delivery.</p>
+          <div class="actions">
+            <a class="button primary" href="#contact">Discuss your project <span aria-hidden="true">↗</span></a>
+            <a class="quiet" href="#services">Explore services <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note">Olegs Celinskis · Founder &amp; Principal Software Engineer</p>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Olegs Celinskis</h1>
-                <p class="hero-subtitle">Director - Principal Software Engineer</p>
-                <p class="hero-description">.NET Software Engineer | DevOps & Cloud Solutions | Based in UK</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                </div>
-            </div>
+        <div class="diagram" aria-hidden="true">
+          <div class="diagram-caption"><span><i></i> DELIVERY MAP</span><span>01 / APPVION</span></div>
+          <div class="diagram-body">
+            <div class="node"><b>01</b><div><small>START WITH</small><strong>Your existing application</strong></div></div>
+            <div class="wire"></div>
+            <div class="node middle"><b>02</b><div><small>CHANGE WHAT NEEDS CHANGING</small><strong>Diagnose · Upgrade · Integrate</strong></div></div>
+            <div class="wire"></div>
+            <div class="node end"><b>03</b><div><small>HAND OVER</small><strong>Tested, documented software</strong></div></div>
+          </div>
+          <div class="diagram-footer"><span>C# / .NET</span><span>AZURE</span><span>APPLIED AI</span></div>
         </div>
+      </div>
     </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <p>
-                    Director and Principal Software Engineer at WTW with 8+ years of experience building scalable, enterprise-level applications.
-                    Specialized in full-stack .NET development, cloud solutions, and DevOps practices. I'm passionate about architecting robust systems,
-                    mentoring teams, and leveraging modern technologies to solve complex business problems.
-                </p>
-                <p>
-                    Microsoft Certified in Azure. Fluent in English and Russian, with experience working in multinational environments across the UK and Switzerland.
-                    Committed to continuous learning and staying at the forefront of software engineering best practices.
-                </p>
-                <div class="about-links">
-                    <a href="https://www.linkedin.com/in/olegscelinskis/" target="_blank" class="link-item">LinkedIn</a>
-                    <a href="mailto:olegs.c@icloud.com" class="link-item">Email</a>
-                    <a href="tel:+447590292036" class="link-item">Call/WhatsApp</a>
-                </div>
-            </div>
-        </div>
+    <div class="strip" id="skills"><div class="wrap stack"><span>CORE STACK</span><span>C# &amp; .NET</span><span>Azure</span><span>WPF &amp; WinForms</span><span>SQL Server</span><span>Azure DevOps</span></div></div>
+    <section class="wrap section" id="services" aria-labelledby="services-title">
+      <div class="section-head"><p class="overline">01 / SERVICES</p><h2 id="services-title">What I can help with</h2><p>Start with a single issue or plan a staged modernisation. I’ll help you work out what is worth changing first.</p></div>
+      <div class="services">
+        <article class="card"><span class="card-tag">01 / MODERNISE</span><h3>Legacy application modernisation</h3><p>Move from .NET Framework to modern .NET, untangle brittle dependencies and upgrade WPF, WinForms or ASP.NET applications in stages.</p></article>
+        <article class="card"><span class="card-tag">02 / MIGRATE</span><h3>Azure &amp; cloud migration</h3><p>Plan and move applications, APIs and SQL workloads. Set up networking, managed identity, deployment pipelines and a rollback plan.</p></article>
+        <article class="card"><span class="card-tag">03 / STABILISE</span><h3>Bug fixes &amp; performance</h3><p>Trace recurring failures, slow queries or unreliable releases. Reproduce the problem, fix the root cause and add checks that catch it next time.</p></article>
+        <article class="card"><span class="card-tag">04 / INTEGRATE</span><h3>AI &amp; workflow automation</h3><p>Add document extraction, transcription, search or assisted drafting to an existing product. Start with one workflow and agree how to measure accuracy and where human review is needed.</p></article>
+      </div>
     </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2>Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>WTW - Principal Engineer</h3>
-                        <div class="project-links">
-                            <a href="https://www.linkedin.com/company/wtw/" target="_blank">Company</a>
-                        </div>
-                    </div>
-                    <p>Leading software architecture and development of enterprise-scale applications. Designing full-stack solutions, managing DevOps infrastructure, and mentoring engineering teams.</p>
-                    <div class="project-tags">
-                        <span class="tag">.NET</span>
-                        <span class="tag">C#</span>
-                        <span class="tag">Azure</span>
-                        <span class="tag">WPF</span>
-                        <span class="tag">SQL</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>ABB - R&D SW Architecture</h3>
-                        <div class="project-links">
-                            <a href="https://www.abb.com/" target="_blank">Company</a>
-                        </div>
-                    </div>
-                    <p>Contributed to R&D initiatives at a global technology leader. Developed software architecture solutions, worked on desktop applications and cloud integration using modern .NET technologies.</p>
-                    <div class="project-tags">
-                        <span class="tag">.NET</span>
-                        <span class="tag">C#</span>
-                        <span class="tag">WPF</span>
-                        <span class="tag">Azure</span>
-                        <span class="tag">TFS</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>Freelance Web Developer</h3>
-                        <div class="project-links">
-                            <a href="https://www.linkedin.com/in/olegscelinskis/" target="_blank">Portfolio</a>
-                        </div>
-                    </div>
-                    <p>6+ years of freelance web development and graphics design experience. Delivered custom solutions for diverse clients, ranging from web applications to branding and design work.</p>
-                    <div class="project-tags">
-                        <span class="tag">Web Development</span>
-                        <span class="tag">Full Stack</span>
-                        <span class="tag">Graphics Design</span>
-                        <span class="tag">UI/UX</span>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="process section" aria-labelledby="process-title">
+      <div class="wrap"><div class="section-head"><p class="overline">02 / HOW WE WORK</p><h2 id="process-title">A clear scope before work starts</h2></div>
+        <ol class="steps">
+          <li><span>01</span><h3>Understand the problem</h3><p>Share what runs today, what’s going wrong and what must stay working.</p></li>
+          <li><span>02</span><h3>Agree the first change</h3><p>Define the scope, risks and what a successful release looks like.</p></li>
+          <li><span>03</span><h3>Deliver and hand over</h3><p>Review the changes, how they were tested and how to operate or roll them back.</p></li>
+        </ol>
+      </div>
     </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2>Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>.NET & Backend</h3>
-                    <ul>
-                        <li>C# & .NET Framework</li>
-                        <li>ASP.NET MVC</li>
-                        <li>WPF & MVVM</li>
-                        <li>REST APIs</li>
-                        <li>Microservices</li>
-                    </ul>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Cloud & DevOps</h3>
-                    <ul>
-                        <li>Microsoft Azure</li>
-                        <li>Azure DevOps</li>
-                        <li>CI/CD Pipelines</li>
-                        <li>TFS / Git</li>
-                        <li>Infrastructure as Code</li>
-                    </ul>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Databases & Data</h3>
-                    <ul>
-                        <li>SQL Server</li>
-                        <li>T-SQL</li>
-                        <li>Database Design</li>
-                        <li>Query Optimization</li>
-                    </ul>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Other</h3>
-                    <ul>
-                        <li>Scrum & Agile</li>
-                        <li>Software Architecture</li>
-                        <li>Team Leadership</li>
-                        <li>Graphics Design</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+    <section class="wrap section about" id="about" aria-labelledby="founder-title">
+      <div>
+        <p class="overline">03 / FOUNDER</p>
+        <h2 id="founder-title">Olegs Celinskis</h2>
+        <p class="founder-title">Founder &amp; Principal Software Engineer</p>
+        <p>I founded Appvion to give businesses direct access to a senior engineer who can diagnose a problem, make the changes and explain what was done. My background includes principal engineering at WTW and software R&amp;D at ABB, with hands-on work across .NET, desktop applications, Azure and DevOps.</p>
+        <a class="text-link" href="https://www.linkedin.com/in/olegscelinskis/">See my engineering background on LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+      <article class="work" id="projects">
+        <p class="overline">INDEPENDENT PROJECT</p>
+        <h3>RunaAI Desktop</h3>
+        <p>A Windows transcription application that runs speech recognition locally, including support for Latvian. An example of putting AI inside a desktop workflow without relying on a hosted transcription service.</p>
+        <a class="text-link" href="https://github.com/01egi4/RunaAI-desktop/releases/latest">View the public release <span aria-hidden="true">↗</span></a>
+      </article>
     </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <p class="contact-intro">I'm always interested in hearing about new projects and opportunities.</p>
-            <div class="contact-content">
-                <a href="mailto:your-email@example.com" class="btn btn-primary btn-large">Send Me an Email</a>
-            </div>
-            <div class="contact-links">
-                <a href="mailto:olegs.c@icloud.com">Email</a>
-                <a href="https://www.linkedin.com/in/olegscelinskis/" target="_blank">LinkedIn</a>
-                <a href="https://t.me/o1egi4" target="_blank">Telegram</a>
-            </div>
-        </div>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner"><div><p class="eyebrow"><span aria-hidden="true"></span> Project enquiries</p><h2 id="contact-title">What needs fixing or moving?</h2><p>Tell me what your application does, what you want to change and whether there’s a deadline. An outline is enough to start.</p></div>
+        <div class="contact-links"><a class="button primary" href="mailto:olegs.c@icloud.com?subject=Appvion%20project%20enquiry">Email Olegs <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/olegscelinskis/">Message me on LinkedIn</a></div>
+      </div>
     </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Olegs Celinskis. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><img src="appvion.svg" width="28" height="28" alt="">Appvion<span class="brand-dot">.</span></a><span>Independent software consultancy by Olegs Celinskis</span><a href="#home">Back to top ↑</a></div></footer>
 </body>
 </html>
